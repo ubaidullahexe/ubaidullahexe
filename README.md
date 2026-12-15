@@ -1,296 +1,203 @@
 
-<!-- ======================================================
-     MUHAMMAD UBAIDULLAH | GITHUB PROFILE
-     Professional AI & Software Developer Portfolio
-====================================================== -->
-
 <!-- ================= TOP HEADER ================= -->
 
 <div align="center">
 
-<img width="100%" height="200" src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=200&section=header&text=MUHAMMAD%20UBAIDULLAH&fontSize=42&fontColor=FFFFFF&fontAlignY=40&desc=AI%20STUDENT%20%7C%20SOFTWARE%20DEVELOPER%20%7C%20TECH%20EXPLORER&descSize=15&descAlignY=65&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:090979,50:4B0082,100:00D4FF&text=Muhammad%20Ubaidullah&fontColor=FFFFFF&fontSize=48&fontAlignY=40&desc=AI%20Student%20%7C%20Developer%20%7C%20Tech%20Explorer&descAlignY=60&descSize=17&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+With+Modern+Technologies;Passionate+About+Software+Engineering;Learning+Something+New+Every+Day"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Exploring+Artificial+Intelligence;Learning+New+Technologies;Creating+Modern+Web+Experiences" alt="Typing SVG"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/muhammadubaidullah570-lgtm">
-<img src="https://img.shields.io/badge/GITHUB-VIEW%20PROFILE-111827?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<img src="https://img.shields.io/badge/FOCUS-ARTIFICIAL%20INTELLIGENCE-0EA5E9?style=for-the-badge"/>
-
-</div>
-
-<br/>
-
-<!-- ================= INTRODUCTION ================= -->
-
-<h2 align="center">01 / PROFESSIONAL INTRODUCTION</h2>
-
-<div align="center">
-
-### Muhammad Ubaidullah
-
-**AI Student | Programmer | Technology Enthusiast**
-
-</div>
-
-I am an aspiring technology professional passionate about Artificial Intelligence, software development, and emerging technologies.
-
-My curiosity drives me to explore different technology stacks, understand modern software architectures, and transform creative ideas into practical solutions.
-
-I believe in continuous learning, experimentation, and building a strong foundation in computer science and AI engineering.
-
-<br/>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-**CURRENT IDENTITY**
-
-AI Student
-
-Software Development Learner
-
-Technology Explorer
-
-</td>
-<td width="50%" valign="top">
-
-**CORE INTERESTS**
-
-Artificial Intelligence
-
-Programming & Problem Solving
-
-Software Engineering
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ================= TECHNICAL EXPERTISE ================= -->
-
-<h2 align="center">02 / TECHNICAL EXPERTISE</h2>
-
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=cpp,c,python,js&theme=dark" />
-
-<br/><br/>
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery&theme=dark" />
-
-<br/><br/>
-
-### Artificial Intelligence & Machine Learning
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark" />
-
-<br/><br/>
-
-### Development Environment & Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows&theme=dark" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
-<img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white"/>
-
-</div>
-
----
-
-<!-- ================= AI ENGINEERING ================= -->
-
-<h2 align="center">03 / AI ENGINEERING JOURNEY</h2>
-
-Artificial Intelligence is one of the most exciting areas of technology. I am interested in understanding how intelligent systems work and how they can be developed to solve real-world problems.
-
-<table width="100%">
-<tr>
-<th align="left">TECHNOLOGY</th>
-<th align="left">EXPLORATION AREA</th>
-</tr>
-<tr>
-<td>Python Programming</td>
-<td>Programming and Automation</td>
-</tr>
-<tr>
-<td>Data Science</td>
-<td>Data Analysis and Visualization</td>
-</tr>
-<tr>
-<td>Machine Learning</td>
-<td>Algorithms and Predictive Models</td>
-</tr>
-<tr>
-<td>Deep Learning</td>
-<td>Neural Networks</td>
-</tr>
-<tr>
-<td>Generative AI</td>
-<td>Large Language Models and Prompt Engineering</td>
-</tr>
-<tr>
-<td>AI Engineering</td>
-<td>Model Integration and AI Applications</td>
-</tr>
-<tr>
-<td>Deployment</td>
-<td>Building and Deploying Applications</td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/LEARNING-ALWAYS%20IN%20PROGRESS-0EA5E9?style=for-the-badge"/>
-
-</div>
-
----
-
-<!-- ================= DEVELOPMENT INTERESTS ================= -->
-
-<h2 align="center">04 / WHAT I'M EXPLORING</h2>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### Software Development
-
-Building programming fundamentals, improving problem-solving abilities, and exploring software engineering concepts.
-
-</td>
-<td width="50%" valign="top">
-
-### Artificial Intelligence
-
-Understanding AI technologies, machine learning concepts, intelligent applications, and emerging innovations.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Web Technologies
-
-Exploring modern frontend technologies, responsive layouts, and interactive web experiences.
-
-</td>
-<td width="50%" valign="top">
-
-### Technology Research
-
-Discovering new frameworks, development tools, platforms, and different technology stacks.
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ================= PROJECT PORTFOLIO ================= -->
-
-<h2 align="center">05 / PROJECT PORTFOLIO</h2>
-
-I enjoy learning by building. Here are some of the project areas I have worked on or explored.
-
-<table width="100%">
-<tr>
-<th align="left">PROJECT</th>
-<th align="left">TECHNOLOGY</th>
-<th align="left">CATEGORY</th>
-</tr>
-<tr>
-<td>Number Guessing Game</td>
-<td>C++</td>
-<td>Programming</td>
-</tr>
-<tr>
-<td>Signup Form Validation</td>
-<td>HTML, CSS, jQuery, Bootstrap</td>
-<td>Web Development</td>
-</tr>
-<tr>
-<td>Responsive Web Experiments</td>
-<td>HTML, CSS, Bootstrap</td>
-<td>Frontend</td>
-</tr>
-<tr>
-<td>Programming Exercises</td>
-<td>C++</td>
-<td>Problem Solving</td>
-</tr>
-</table>
-
-<div align="center">
-
 <a href="https://github.com/muhammadubaidullah570-lgtm?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore-Projects-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-<!-- ================= DEVELOPMENT PHILOSOPHY ================= -->
+<!-- ================= ABOUT ME ================= -->
 
-<h2 align="center">06 / DEVELOPMENT PHILOSOPHY</h2>
+<h2 align="center">
+  <img src="https://img.shields.io/badge/ABOUT%20ME-6C63FF?style=for-the-badge"/>
+</h2>
 
 <div align="center">
 
-### My Approach to Technology
+### Hello, I'm Muhammad Ubaidullah
+
+**AI Student | Developer | Technology Explorer**
+
+I am passionate about programming, artificial intelligence, and modern technologies. I enjoy learning new skills, experimenting with different tools, and building projects that turn ideas into reality.
+
+</div>
 
 <br/>
 
-**01. EXPLORE**
+<table align="center">
+<tr>
+<td width="50%" valign="top">
 
-Understand new technologies and discover possibilities.
+### CURRENT FOCUS
+
+- Learning programming fundamentals
+- Exploring Artificial Intelligence
+- Improving web development skills
+- Building practical projects
+- Exploring modern technologies
+
+</td>
+<td width="50%" valign="top">
+
+### MY MINDSET
+
+- Learn something new every day
+- Build before you perfect
+- Stay curious and creative
+- Solve problems through code
+- Keep improving consistently
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= TECHNOLOGY STACK ================= -->
+
+<h2 align="center">
+  <img src="https://img.shields.io/badge/TECHNOLOGY%20STACK-00BFA6?style=for-the-badge"/>
+</h2>
+
+<h3 align="center">Programming Languages</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=cpp,python,js&theme=dark"/>
+</p>
+
+<h3 align="center">Web Development</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery&theme=dark"/>
+</p>
+
+<h3 align="center">AI & Machine Learning — Exploring</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark"/>
+</p>
+
+<h3 align="center">Tools & Platforms</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark"/>
+</p>
+
+---
+
+<!-- ================= LEARNING ROADMAP ================= -->
+
+<h2 align="center">
+  <img src="https://img.shields.io/badge/LEARNING%20ROADMAP-FF6B6B?style=for-the-badge"/>
+</h2>
+
+<div align="center">
+
+| Area | Learning Goals |
+|:---:|:---|
+| Programming | C++, Python, JavaScript |
+| Frontend | HTML, CSS, Bootstrap |
+| Backend | Exploring backend development |
+| Artificial Intelligence | Machine Learning and Deep Learning |
+| Tools | Git, GitHub, VS Code |
+
+</div>
+
+---
+
+<!-- ================= WHAT I BUILD ================= -->
+
+<h2 align="center">
+  <img src="https://img.shields.io/badge/WHAT%20I%20BUILD-FF9F43?style=for-the-badge"/>
+</h2>
+
+<table align="center">
+<tr>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/WEB-Development-0EA5E9?style=for-the-badge"/>
 
 <br/><br/>
 
-**02. LEARN**
+Modern websites, responsive layouts, and interactive interfaces.
 
-Build strong fundamentals and develop technical knowledge.
+</td>
+<td align="center" width="33%">
 
-<br/><br/>
-
-**03. EXPERIMENT**
-
-Turn concepts into practical experiments and projects.
+<img src="https://img.shields.io/badge/AI-Exploration-8B5CF6?style=for-the-badge"/>
 
 <br/><br/>
 
-**04. BUILD**
+Exploring machine learning, intelligent systems, and AI tools.
 
-Create useful applications and meaningful solutions.
+</td>
+<td align="center" width="33%">
+
+<img src="https://img.shields.io/badge/CODE-Projects-10B981?style=for-the-badge"/>
 
 <br/><br/>
 
-**05. INNOVATE**
+Programming exercises, problem-solving, and creative applications.
 
-Keep improving and explore what comes next.
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= FEATURED PROJECTS ================= -->
+
+<h2 align="center">
+  <img src="https://img.shields.io/badge/FEATURED%20PROJECTS-F59E0B?style=for-the-badge"/>
+</h2>
+
+<div align="center">
+
+| Project | Description | Technology |
+|:---|:---|:---|
+| Guessing Game | Interactive number guessing game | C++ |
+| Signup Form | Form validation and user input handling | HTML, CSS, jQuery |
+| Web Projects | Responsive website experiments | Bootstrap, JavaScript |
+
+</div>
+
+<p align="center">
+  <a href="https://github.com/muhammadubaidullah570-lgtm?tab=repositories">
+    <img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-6C63FF?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<!-- ================= DEVELOPER PHILOSOPHY ================= -->
+
+<h2 align="center">
+  <img src="https://img.shields.io/badge/DEVELOPER%20PHILOSOPHY-EC4899?style=for-the-badge"/>
+</h2>
+
+<div align="center">
+
+### "Code. Learn. Build. Repeat."
+
+I believe every great developer starts with curiosity, grows through practice, and improves by building real things.
+
+**My goal is to keep learning and create technology that makes a difference.**
 
 </div>
 
@@ -298,25 +205,15 @@ Keep improving and explore what comes next.
 
 <!-- ================= CONNECT ================= -->
 
-<h2 align="center">07 / CONNECT & COLLABORATE</h2>
+<h2 align="center">
+  <img src="https://img.shields.io/badge/CONNECT%20WITH%20ME-06B6D4?style=for-the-badge"/>
+</h2>
 
-<div align="center">
-
-I am always interested in connecting with developers, AI enthusiasts, and technology explorers.
-
-<br/><br/>
-
+<p align="center">
 <a href="https://github.com/muhammadubaidullah570-lgtm">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<br/><br/>
-
-<a href="https://github.com/muhammadubaidullah570-lgtm?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20My%20Work-0EA5E9?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+</p>
 
 ---
 
@@ -324,16 +221,14 @@ I am always interested in connecting with developers, AI enthusiasts, and techno
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0B1220&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:4B0082,100:090979&height=120&section=footer"/>
 
-### THINK. LEARN. DEVELOP. INNOVATE.
+<img src="https://img.shields.io/badge/THANKS%20FOR%20VISITING-6C63FF?style=for-the-badge"/>
 
-**Building knowledge today. Creating possibilities for tomorrow.**
+<br/><br/>
 
-<br/>
+**Muhammad Ubaidullah**
 
-<sub>MUHAMMAD UBAIDULLAH | AI & TECHNOLOGY</sub>
+<sub>Building my future, one line of code at a time.</sub>
 
 </div>
-
-<!-- ================= END OF PROFILE ================= -->
