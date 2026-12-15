@@ -10,11 +10,11 @@
 
 <br/>
 
-<a href="https://github.com/muhammadubaidullah570-lgtm">
+<a href="https://github.com/ubaidullahexe">
 <img src="https://img.shields.io/badge/GitHub-My%20Profile-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=muhammadubaidullah570-lgtm&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=ubaidullahexe&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS"/>
 
 </div>
 
