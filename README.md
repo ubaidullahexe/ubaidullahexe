@@ -1,3 +1,4 @@
+
 <!-- ================= TOP HEADER ================= -->
 
 <div align="center">
@@ -8,12 +9,12 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2500&pause=700&color=00D4FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Enthusiast;Software+Development+Learner;Exploring+Modern+Technologies;Building+Ideas+With+Code;Always+Learning+Something+New"/>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/ubaidullahexe">
-<img src="https://img.shields.io/badge/GitHub-My%20Profile-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-My%20Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
+&nbsp;
 <img src="https://komarev.com/ghpvc/?username=ubaidullahexe&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS"/>
 
 </div>
@@ -36,7 +37,7 @@ I love exploring different technology stacks, learning new concepts, experimenti
 
 </div>
 
-<div>
+<br/>
 
 ---
 
@@ -44,11 +45,13 @@ I love exploring different technology stacks, learning new concepts, experimenti
 
 <h2 align="center">⚡ WHAT I DO</h2>
 
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
 ### 🤖 AI & Innovation
+
+<br/>
 
 - Exploring Artificial Intelligence
 - Learning Machine Learning
@@ -57,9 +60,12 @@ I love exploring different technology stacks, learning new concepts, experimenti
 - Experimenting with AI tools
 
 </td>
-<td width="50%" valign="top">
+
+<td width="50%" align="center" valign="top">
 
 ### 💻 Development
+
+<br/>
 
 - Programming and problem solving
 - C++ development
@@ -83,13 +89,19 @@ I love exploring different technology stacks, learning new concepts, experimenti
 
 <img src="https://skillicons.dev/icons?i=cpp,c,python,js&theme=dark" />
 
+<br/><br/>
+
 ### Web Development
 
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery&theme=dark" />
 
+<br/><br/>
+
 ### AI & Machine Learning — Exploring
 
 <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark" />
+
+<br/><br/>
 
 ### Developer Tools
 
@@ -103,20 +115,48 @@ I love exploring different technology stacks, learning new concepts, experimenti
 
 <h2 align="center">🧠 MY AI ENGINEERING ROADMAP</h2>
 
-<div align="center">
-
-| Area | Learning Journey |
-|:---|:---|
-| 🐍 Python | Programming & Automation |
-| 📊 Data Science | NumPy, Pandas & Visualization |
-| 🧮 Mathematics | Linear Algebra & Statistics |
-| 🤖 Machine Learning | Model Training & Evaluation |
-| 🧠 Deep Learning | Neural Networks |
-| 💬 Generative AI | LLMs & Prompt Engineering |
-| 🔌 AI Engineering | APIs & Model Integration |
-| 🚀 Deployment | Building AI Applications |
-
-</div>
+<table width="100%">
+<thead>
+<tr>
+<th align="center" width="35%">AREA</th>
+<th align="center" width="65%">LEARNING JOURNEY</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">🐍 Python</td>
+<td align="center">Programming & Automation</td>
+</tr>
+<tr>
+<td align="center">📊 Data Science</td>
+<td align="center">NumPy, Pandas & Visualization</td>
+</tr>
+<tr>
+<td align="center">🧮 Mathematics</td>
+<td align="center">Linear Algebra & Statistics</td>
+</tr>
+<tr>
+<td align="center">🤖 Machine Learning</td>
+<td align="center">Model Training & Evaluation</td>
+</tr>
+<tr>
+<td align="center">🧠 Deep Learning</td>
+<td align="center">Neural Networks</td>
+</tr>
+<tr>
+<td align="center">💬 Generative AI</td>
+<td align="center">LLMs & Prompt Engineering</td>
+</tr>
+<tr>
+<td align="center">🔌 AI Engineering</td>
+<td align="center">APIs & Model Integration</td>
+</tr>
+<tr>
+<td align="center">🚀 Deployment</td>
+<td align="center">Building AI Applications</td>
+</tr>
+</tbody>
+</table>
 
 ---
 
@@ -126,48 +166,74 @@ I love exploring different technology stacks, learning new concepts, experimenti
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/Explore%20My%20Repositories-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+<a href="https://github.com/ubaidullahexe?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
 </div>
 
-| Project | Technology | Description |
-|:---|:---|:---|
-| 🎮 Guessing Game | C++ | Interactive guessing game |
-| 📝 Signup Validation | jQuery, Bootstrap | Form validation project |
-| 🌐 Web Development | HTML, CSS, JS | Front-end experiments |
-| 🤖 AI Projects | Python | Future AI experiments |
+<br/>
+
+<table width="100%">
+<tr>
+<th align="center" width="25%">PROJECT</th>
+<th align="center" width="25%">TECHNOLOGY</th>
+<th align="center" width="50%">DESCRIPTION</th>
+</tr>
+<tr>
+<td align="center">🎮 Guessing Game</td>
+<td align="center">C++</td>
+<td align="center">Interactive number guessing game</td>
+</tr>
+<tr>
+<td align="center">📝 Signup Validation</td>
+<td align="center">jQuery, Bootstrap</td>
+<td align="center">Form validation project</td>
+</tr>
+<tr>
+<td align="center">🌐 Web Development</td>
+<td align="center">HTML, CSS, JS</td>
+<td align="center">Front-end experiments</td>
+</tr>
+<tr>
+<td align="center">🤖 AI Projects</td>
+<td align="center">Python</td>
+<td align="center">Future AI experiments</td>
+</tr>
+</table>
 
 ---
 
 <!-- ================= GITHUB STATS ================= -->
+ 
+----
 
 <h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+<table width="100%">
+<tr>
+<td width="50%" align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=ubaidullahexe&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
 
-<br/><br/>
+</td>
+<td width="50%" align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ubaidullahexe&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=ubaidullahexe&theme=tokyonight&hide_border=true"/>
 
 </div>
 
----
-
-<!-- ================= CONTRIBUTION GRAPH ================= -->
-
-
-
----
-
-<!-- ================= SNAKE GAME ================= -->
-
----
+--
 
 <!-- ================= DEVELOPER PHILOSOPHY ================= -->
 
@@ -191,15 +257,15 @@ I love exploring different technology stacks, learning new concepts, experimenti
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/ubaidullahexe">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
+&nbsp;
 <a href="https://www.linkedin.com/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
-<a href="mailto:YOUR_EMAIL">
+&nbsp;
+<a href="mailto:muhammadubaidullah570@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -224,5 +290,3 @@ I love exploring different technology stacks, learning new concepts, experimenti
 <sub>Made with passion by Muhammad Ubaidullah</sub>
 
 </div>
-
-
