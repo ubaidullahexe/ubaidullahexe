@@ -183,25 +183,11 @@ me = Developer()
 
 <!-- ================= CONTRIBUTION GRAPH ================= -->
 
-<h2 align="center">📈 CONTRIBUTION GRAPH</h2>
 
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
-
-</div>
 
 ---
 
 <!-- ================= SNAKE GAME ================= -->
-
-<h2 align="center">🐍 CONTRIBUTION SNAKE GAME</h2>
-
-<div align="center">
-
-<img width="100%" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
-
-</div>
 
 ---
 
