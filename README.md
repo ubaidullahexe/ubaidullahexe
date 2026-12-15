@@ -214,16 +214,7 @@ I love exploring different technology stacks, learning new concepts, experimenti
 
 <table width="100%">
 <tr>
-<td width="50%" align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=ubaidullahexe&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-
-</td>
-<td width="50%" align="center">
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ubaidullahexe&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</td>
 </tr>
 </table>
 
