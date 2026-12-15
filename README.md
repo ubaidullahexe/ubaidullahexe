@@ -1,274 +1,230 @@
-
-<!-- ===================================================== -->
-<!--                 CREATIVE PROFILE README                -->
-<!-- ===================================================== -->
+<!-- ================= TOP HEADER ================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=240&color=0:10102B,35:432371,70:7B2FF7,100:F107A3&text=UBAIDULLAH&fontSize=65&fontColor=FFFFFF&fontAlignY=42&animation=twinkling&desc=THE%20MIND%20BEHIND%20THE%20CODE&descSize=16&descAlignY=65"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00D4FF&height=200&section=header&text=MUHAMMAD%20UBAIDULLAH&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20STUDENT%20%7C%20DEVELOPER%20%7C%20TECH%20EXPLORER&descAlignY=58&descSize=15"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=650&lines=Initializing+Creative+Mind...;Welcome+to+my+Digital+Universe;I+turn+coffee+into+code;Currently+exploring+the+future+of+AI;Dream.+Design.+Develop." />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-00D4AA?style=for-the-badge&labelColor=10102B"/>
-<img src="https://img.shields.io/badge/MODE-CREATIVE%20DEVELOPER-9B5DE5?style=for-the-badge&labelColor=10102B"/>
-
-</div>
-
----
-
-<div align="center">
-
-# THE DEVELOPER BEHIND THE SCREEN
-
-### Muhammad Ubaidullah
-
-**AI Student · Programmer · Digital Creator**
-
-I don't just write code. I explore ideas, experiment with technology, break things, fix them, and learn something new along the way.
-
-</div>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2500&pause=700&color=00D4FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Enthusiast;Software+Development+Learner;Exploring+Modern+Technologies;Building+Ideas+With+Code;Always+Learning+Something+New"/>
 
 <br/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-## WHO AM I?
-
-```yaml
-name: Muhammad Ubaidullah
-role: AI Student & Developer
-mindset: Creative Thinker
-passion:
-  - Programming
-  - Artificial Intelligence
-  - Web Development
-currently: Exploring New Technologies
-mission: Build Something Meaningful
-```
-
-</td>
-<td width="50%" valign="top">
-
-## MY DEVELOPER DNA
-
-```text
-CREATIVITY    ██████████
-CURIOSITY     ██████████
-LEARNING      ██████████
-EXPERIMENTS   ██████████
-COFFEE        ∞
-```
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-# MY DIGITAL TOOLBOX
-
-*Different tools. Different possibilities. One curious mind.*
-
-</div>
-
-<table align="center">
-<tr>
-<td align="center" width="50%">
-
-### PROGRAMMING
-
-<img src="https://skillicons.dev/icons?i=cpp,python,js&theme=dark"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/LOGIC-First-00F5D4?style=flat-square"/>
-
-</td>
-<td align="center" width="50%">
-
-### WEB CREATION
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery&theme=dark"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/PIXELS-Into%20Possibilities-F15BB5?style=flat-square"/>
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### AI EXPLORATION
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/FUTURE-AI%20EXPLORER-9B5DE5?style=flat-square"/>
-
-</td>
-<td align="center" width="50%">
-
-### DEVELOPER TOOLS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/BUILD-TEST-REPEAT-FEE440?style=flat-square&labelColor=202020"/>
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-# THE PROJECT LAB
-
-*Where random ideas become real projects.*
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01 / NUMBER HUNT
-
-<img src="https://img.shields.io/badge/PROJECT-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-
-A fun number guessing game built to practice programming logic and conditional statements.
-
-</td>
-<td width="50%" valign="top">
-
-### 02 / FORM MASTER
-
-<img src="https://img.shields.io/badge/PROJECT-WEB%20DEVELOPMENT-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-
-A signup form project featuring input validation and interactive feedback.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 / WEB PLAYGROUND
-
-<img src="https://img.shields.io/badge/PROJECT-FRONTEND-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-
-A collection of experiments with responsive layouts and frontend components.
-
-</td>
-<td width="50%" valign="top">
-
-### 04 / FUTURE BUILDS
-
-<img src="https://img.shields.io/badge/PROJECT-EXPLORING-9B5DE5?style=for-the-badge"/>
-
-New ideas, new technologies, and new possibilities are always in progress.
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/muhammadubaidullah570-lgtm?tab=repositories">
-<img src="https://img.shields.io/badge/ENTER%20THE%20PROJECT%20LAB-7B2FF7?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-# CURRENTLY IN MY WORKSHOP
-
-</div>
-
-<table align="center">
-<tr>
-<td align="center">
-
-<img src="https://img.shields.io/badge/01-PROGRAMMING-00BBF9?style=for-the-badge"/>
-
-<br/><br/>
-
-Strengthening coding fundamentals and problem-solving.
-
-</td>
-<td align="center">
-
-<img src="https://img.shields.io/badge/02-ARTIFICIAL%20INTELLIGENCE-9B5DE5?style=for-the-badge"/>
-
-<br/><br/>
-
-Exploring machine learning and intelligent applications.
-
-</td>
-<td align="center">
-
-<img src="https://img.shields.io/badge/03-WEB%20TECHNOLOGY-F15BB5?style=for-the-badge"/>
-
-<br/><br/>
-
-Learning to create better digital experiences.
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-# A LITTLE DEVELOPER HUMOR
-
-<img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Random Developer Joke"/>
-
-<br/><br/>
-
-```javascript
-while (alive) {
-    learn();
-    build();
-    debug();
-    repeat();
-}
-```
-
-</div>
-
----
-
-<div align="center">
-
-# LET'S CONNECT
 
 <a href="https://github.com/muhammadubaidullah570-lgtm">
-<img src="https://img.shields.io/badge/GITHUB-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-My%20Profile-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=muhammadubaidullah570-lgtm&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS"/>
+
+</div>
+
+---
+
+<!-- ================= ABOUT ME ================= -->
+
+<h2 align="center">👨‍💻 ABOUT ME</h2>
+
+<div align="center">
+
+### Hello, World! I'm Ubaidullah 👋
+
+**AI Student | Coder | Technology Explorer**
+
+I am a technology enthusiast with a strong interest in Artificial Intelligence, programming, and software development.
+
+I love exploring different technology stacks, learning new concepts, experimenting with code, and discovering how technology can solve real-world problems.
+
+</div>
+
+<div>
+
+---
+
+<!-- ================= WHAT I DO ================= -->
+
+<h2 align="center">⚡ WHAT I DO</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AI & Innovation
+
+- Exploring Artificial Intelligence
+- Learning Machine Learning
+- Understanding intelligent systems
+- Exploring Generative AI
+- Experimenting with AI tools
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Development
+
+- Programming and problem solving
+- C++ development
+- Front-end web development
+- Building interactive projects
+- Exploring new tech stacks
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= TECH STACK ================= -->
+
+<h2 align="center">🛠️ TECHNOLOGY STACK</h2>
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,c,python,js&theme=dark" />
+
+### Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery&theme=dark" />
+
+### AI & Machine Learning — Exploring
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark" />
+
+### Developer Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
+
+</div>
+
+---
+
+<!-- ================= AI ROADMAP ================= -->
+
+<h2 align="center">🧠 MY AI ENGINEERING ROADMAP</h2>
+
+<div align="center">
+
+| Area | Learning Journey |
+|:---|:---|
+| 🐍 Python | Programming & Automation |
+| 📊 Data Science | NumPy, Pandas & Visualization |
+| 🧮 Mathematics | Linear Algebra & Statistics |
+| 🤖 Machine Learning | Model Training & Evaluation |
+| 🧠 Deep Learning | Neural Networks |
+| 💬 Generative AI | LLMs & Prompt Engineering |
+| 🔌 AI Engineering | APIs & Model Integration |
+| 🚀 Deployment | Building AI Applications |
+
+</div>
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/Explore%20My%20Repositories-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</div>
+
+| Project | Technology | Description |
+|:---|:---|:---|
+| 🎮 Guessing Game | C++ | Interactive guessing game |
+| 📝 Signup Validation | jQuery, Bootstrap | Form validation project |
+| 🌐 Web Development | HTML, CSS, JS | Front-end experiments |
+| 🤖 AI Projects | Python | Future AI experiments |
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+<h2 align="center">📊 GITHUB STATISTICS</h2>
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+<!-- ================= CONTRIBUTION GRAPH ================= -->
+
+
+
+---
+
+<!-- ================= SNAKE GAME ================= -->
+
+---
+
+<!-- ================= DEVELOPER PHILOSOPHY ================= -->
+
+<h2 align="center">💡 MY DEVELOPER PHILOSOPHY</h2>
+
+<div align="center">
+
+### "Technology never stops evolving, and neither should we."
+
+<br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=500&lines=Think+Big.;Code+Smart.;Explore+More.;Never+Stop+Learning."/>
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+<h2 align="center">🌐 CONNECT WITH ME</h2>
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### OPEN TO IDEAS. ALWAYS READY TO LEARN.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:10102B,40:432371,75:7B2FF7,100:F107A3&section=footer"/>
-
-**Muhammad Ubaidullah**  
-<sub>Not just writing code. Creating possibilities.</sub>
+**Open to technology, collaboration, and new opportunities.**
 
 </div>
+
+---
+
+<!-- ================= BOTTOM FOOTER ================= -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:090979,100:020024&height=130&section=footer"/>
+
+### 🚀 LEARN • BUILD • INNOVATE
+
+**Thanks for visiting my GitHub profile!**
+
+<sub>Made with passion by Muhammad Ubaidullah</sub>
+
+</div>
+
+ya emoji use nai kro 
+prer step boyy a to z 
+grph or snake game add nai kro
