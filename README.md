@@ -37,6 +37,7 @@ I love exploring different technology stacks, learning new concepts, experimenti
 
 </div>
 
+<div>
 me = Developer()
 ```
 
