@@ -11,11 +11,11 @@
 
 <br/>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/muhammadubaidullah570-lgtm">
 <img src="https://img.shields.io/badge/GitHub-My%20Profile-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=muhammadubaidullah570-lgtm&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -36,26 +36,6 @@ I am a technology enthusiast with a strong interest in Artificial Intelligence, 
 I love exploring different technology stacks, learning new concepts, experimenting with code, and discovering how technology can solve real-world problems.
 
 </div>
-
-```python
-class Developer:
-
-    name = "Muhammad Ubaidullah"
-    role = "AI Student & Developer"
-    location = "Pakistan"
-
-    interests = [
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Software Engineering",
-        "Web Development",
-        "Emerging Technologies"
-    ]
-
-    mindset = "Learn. Explore. Build. Repeat."
-
-    def goal(self):
-        return "Become an AI Engineer"
 
 me = Developer()
 ```
