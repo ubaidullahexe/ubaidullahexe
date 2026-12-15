@@ -225,6 +225,4 @@ I love exploring different technology stacks, learning new concepts, experimenti
 
 </div>
 
-ya emoji use nai kro 
-prer step boyy a to z 
-grph or snake game add nai kro
+
