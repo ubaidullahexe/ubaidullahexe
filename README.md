@@ -1,337 +1,262 @@
-\<!-- ================================================= -->
 
-\<!--              TOP ANIMATED HEADER                -->
+<!-- ================= TOP HEADER ================= -->
 
-\<!-- ================================================= -->
+<div align="center">
 
-\<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00D4FF&height=200&section=header&text=MUHAMMAD%20UBAIDULLAH&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20STUDENT%20%7C%20DEVELOPER%20%7C%20TECH%20EXPLORER&descAlignY=58&descSize=15"/>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:050816,40:111B3D,100:00D4FF&text=UBAIDULLAH&fontSize=65&fontColor=FFFFFF&animation=twinkling&stroke=00D4FF&strokeWidth=1&desc=AI%20STUDENT%20%7C%20DEVELOPER%20%7C%20TECH%20EXPLORER&descSize=17&descAlignY=70](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:050816,40:111B3D,100:00D4FF\&text=UBAIDULLAH\&fontSize=65\&fontColor=FFFFFF\&animation=twinkling\&stroke=00D4FF\&strokeWidth=1\&desc=AI%20STUDENT%20%7C%20DEVELOPER%20%7C%20TECH%20EXPLORER\&descSize=17\&descAlignY=70)"/>
+<br/>
 
-\<br/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=2500&pause=700&color=00D4FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+Enthusiast;Software+Development+Learner;Exploring+Modern+Technologies;Building+Ideas+With+Code;Always+Learning+Something+New"/>
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=700&lines=Exploring+the+World+of+Artificial+Intelligence;Building+Ideas+with+Code;Learning+Multiple+Technology+Stacks;Passionate+About+Innovation+%26+Technology;Future+AI+Engineer+%F0%9F%A4%96](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2500\&pause=800\&color=00D4FF\&center=true\&vCenter=true\&width=700\&lines=Exploring+the+World+of+Artificial+Intelligence;Building+Ideas+with+Code;Learning+Multiple+Technology+Stacks;Passionate+About+Innovation+%26+Technology;Future+AI+Engineer+%F0%9F%A4%96)" />
+<br/>
 
-\<br/>\<br/>
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-My%20Profile-181717?style=for-the-badge&logo=github"/>
+</a>
 
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-\<img src="[https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00D4FF&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=YOUR_USERNAME\&style=for-the-badge\&color=00D4FF\&label=PROFILE+VISITORS)"/>
-\</a>
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00D4FF&label=PROFILE+VIEWS"/>
 
-\<img src="[https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&color=7B61FF&labelColor=050816&logo=github&label=FOLLOWERS](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge\&color=7B61FF\&labelColor=050816\&logo=github\&label=FOLLOWERS)"/>
-
-\</div>
+</div>
 
 ---
 
-\<!-- ================================================= -->
+<!-- ================= ABOUT ME ================= -->
 
-\<!--                  ABOUT ME                        -->
+<h2 align="center">👨‍💻 ABOUT ME</h2>
 
-\<!-- ================================================= -->
+<div align="center">
 
-\<h2 align="center">⚡ WHO AM I?\</h2>
+### Hello, World! I'm Ubaidullah 👋
 
-\<div align="center">
+**AI Student | Coder | Technology Explorer**
 
-### Hey! I'm Muhammad Ubaidullah 👋
+I am a technology enthusiast with a strong interest in Artificial Intelligence, programming, and software development.
 
-**AI Student | Programmer | Technology Explorer**
+I love exploring different technology stacks, learning new concepts, experimenting with code, and discovering how technology can solve real-world problems.
 
-I am passionate about exploring the world of technology, understanding how things work, and transforming ideas into real-world solutions through programming.
-
-\</div>
-
-\<br/>
+</div>
 
 ```python
-class Ubaidullah:
+class Developer:
 
-    def __init__(self):
-        self.name = "Muhammad Ubaidullah"
-        self.role = "AI Student & Developer"
-        self.country = "Pakistan"
+    name = "Muhammad Ubaidullah"
+    role = "AI Student & Developer"
+    location = "Pakistan"
 
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Software Engineering",
-            "Web Development",
-            "Emerging Technologies"
-        ]
+    interests = [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Software Engineering",
+        "Web Development",
+        "Emerging Technologies"
+    ]
 
-        self.mindset = "Learn | Build | Explore | Repeat"
+    mindset = "Learn. Explore. Build. Repeat."
 
-    def current_goal(self):
-        return "Become a skilled AI Engineer"
+    def goal(self):
+        return "Become an AI Engineer"
 
-me = Ubaidullah()
-print(me.current_goal())
+me = Developer()
 ```
 
-- 🤖 Exploring Artificial Intelligence and its applications.
-- 💻 Passionate about programming and software development.
-- 🧠 Interested in Machine Learning and intelligent systems.
-- 🌐 Exploring different technologies and development stacks.
-- 🚀 Always experimenting with new ideas and tools.
-- 🔍 Curious about how modern technology shapes the future.
+---
+
+<!-- ================= WHAT I DO ================= -->
+
+<h2 align="center">⚡ WHAT I DO</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AI & Innovation
+
+- Exploring Artificial Intelligence
+- Learning Machine Learning
+- Understanding intelligent systems
+- Exploring Generative AI
+- Experimenting with AI tools
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Development
+
+- Programming and problem solving
+- C++ development
+- Front-end web development
+- Building interactive projects
+- Exploring new tech stacks
+
+</td>
+</tr>
+</table>
 
 ---
 
-\<!-- ================================================= -->
+<!-- ================= TECH STACK ================= -->
 
-\<!--                 TECH ARSENAL                      -->
+<h2 align="center">🛠️ TECHNOLOGY STACK</h2>
 
-\<!-- ================================================= -->
+<div align="center">
 
-\<h2 align="center">🧰 TECH ARSENAL\</h2>
+### Programming Languages
 
-\<div align="center">
+<img src="https://skillicons.dev/icons?i=cpp,c,python,js&theme=dark" />
 
-### 💻 Programming Languages
+### Web Development
 
-\<img src="[https://skillicons.dev/icons?i=cpp,c,python,js,html,css&theme=dark](https://skillicons.dev/icons?i=cpp,c,python,js,html,css\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery&theme=dark" />
 
-\<br/>\<br/>
+### AI & Machine Learning — Exploring
 
-### 🌐 Web Development
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark" />
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap,jquery&theme=dark](https://skillicons.dev/icons?i=html,css,js,bootstrap,jquery\&theme=dark)" />
+### Developer Tools
 
-\<br/>\<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
 
-### 🤖 AI & Data Science — Exploring
-
-\<img src="[https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark](https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn\&theme=dark)" />
-
-\<br/>\<br/>
-
-### ⚙️ Development Tools
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,windows&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux,windows\&theme=dark)" />
-
-\</div>
+</div>
 
 ---
 
-\<!-- ================================================= -->
+<!-- ================= AI ROADMAP ================= -->
 
-\<!--               AI EXPLORATION                      -->
+<h2 align="center">🧠 MY AI ENGINEERING ROADMAP</h2>
 
-\<!-- ================================================= -->
+<div align="center">
 
-\<h2 align="center">🤖 THE AI EXPLORATION LAB\</h2>
+| Area | Learning Journey |
+|:---|:---|
+| 🐍 Python | Programming & Automation |
+| 📊 Data Science | NumPy, Pandas & Visualization |
+| 🧮 Mathematics | Linear Algebra & Statistics |
+| 🤖 Machine Learning | Model Training & Evaluation |
+| 🧠 Deep Learning | Neural Networks |
+| 💬 Generative AI | LLMs & Prompt Engineering |
+| 🔌 AI Engineering | APIs & Model Integration |
+| 🚀 Deployment | Building AI Applications |
 
-\<div align="center">
-
-| Domain                     | Areas of Exploration                    |
-| :------------------------- | :-------------------------------------- |
-| 🧠 Artificial Intelligence | Intelligent Systems, AI Applications    |
-| 📊 Machine Learning        | Supervised & Unsupervised Learning      |
-| 🕸️ Deep Learning          | Neural Networks, Deep Learning Concepts |
-| 💬 Generative AI           | LLMs, Prompt Engineering, AI Tools      |
-| 📈 Data Science            | NumPy, Pandas, Data Analysis            |
-| 🔌 AI Development          | APIs, Model Integration, Automation     |
-
-\</div>
+</div>
 
 ---
 
-\<!-- ================================================= -->
+<!-- ================= PROJECTS ================= -->
 
-\<!--                CURRENT FOCUS                      -->
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 
-\<!-- ================================================= -->
+<div align="center">
 
-\<h2 align="center">🎯 CURRENT MISSION\</h2>
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/Explore%20My%20Repositories-00D4FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-\<div align="center">
+</div>
 
-\<img src="[https://img.shields.io/badge/01-C%2B%2B%20%26%20Programming-00599C?style=for-the-badge](https://img.shields.io/badge/01-C%2B%2B%20%26%20Programming-00599C?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/02-Python%20%26%20AI-3776AB?style=for-the-badge](https://img.shields.io/badge/02-Python%20%26%20AI-3776AB?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/03-Machine%20Learning-7B61FF?style=for-the-badge](https://img.shields.io/badge/03-Machine%20Learning-7B61FF?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/04-Web%20Development-00BFA6?style=for-the-badge](https://img.shields.io/badge/04-Web%20Development-00BFA6?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/05-New%20Tech%20Exploration-FF8C42?style=for-the-badge](https://img.shields.io/badge/05-New%20Tech%20Exploration-FF8C42?style=for-the-badge)"/>
-
-\<br/>\<br/>
-
-**My philosophy:**
-
-> Don't just learn a technology. Understand it, experiment with it, and build something with it.
-
-\</div>
+| Project | Technology | Description |
+|:---|:---|:---|
+| 🎮 Guessing Game | C++ | Interactive guessing game |
+| 📝 Signup Validation | jQuery, Bootstrap | Form validation project |
+| 🌐 Web Development | HTML, CSS, JS | Front-end experiments |
+| 🤖 AI Projects | Python | Future AI experiments |
 
 ---
 
-\<!-- ================================================= -->
+<!-- ================= GITHUB STATS ================= -->
 
-\<!--                 PROJECT ZONE                      -->
+<h2 align="center">📊 GITHUB STATISTICS</h2>
 
-\<!-- ================================================= -->
+<div align="center">
 
-\<h2 align="center">🚀 PROJECT UNIVERSE\</h2>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-\<div align="center">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
-| Project              | Description                    | Stack             |
-| :------------------- | :----------------------------- | :---------------- |
-| 🎮 Guessing Game     | Interactive programming game   | C++               |
-| 📝 Smart Signup Form | Custom form validation         | HTML, CSS, jQuery |
-| 🌐 Web Experiments   | Front-end development projects | Bootstrap, JS     |
-| 🧠 AI Experiments    | Future AI and ML projects      | Python            |
+<br/><br/>
 
-\<br/>
+<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
 
-**Building today. Innovating tomorrow.**
-
-\</div>
+</div>
 
 ---
 
-\<!-- ================================================= -->
+<!-- ================= CONTRIBUTION GRAPH ================= -->
 
-\<!--               GITHUB ANALYTICS                    -->
+<h2 align="center">📈 CONTRIBUTION GRAPH</h2>
 
-\<!-- ================================================= -->
+<div align="center">
 
-\<h2 align="center">📊 GITHUB ANALYTICS\</h2>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
 
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&icon_color=7B61FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00D4FF\&icon_color=7B61FF\&text_color=FFFFFF)"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D4FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00D4FF\&text_color=FFFFFF)"/>
-
-\<br/>\<br/>
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=050816&ring=00D4FF&fire=7B61FF&currStreakLabel=00D4FF](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true\&background=050816\&ring=00D4FF\&fire=7B61FF\&currStreakLabel=00D4FF)"/>
-
-\</div>
+</div>
 
 ---
 
-\<!-- ================================================= -->
+<!-- ================= SNAKE GAME ================= -->
 
-\<!--               CONTRIBUTION GRAPH                  -->
+<h2 align="center">🐍 CONTRIBUTION SNAKE GAME</h2>
 
-\<!-- ================================================= -->
+<div align="center">
 
-\<h2 align="center">📈 CONTRIBUTION ACTIVITY\</h2>
+<img width="100%" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
 
-\<div align="center">
-
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=050816&color=00D4FF&line=7B61FF&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20JOURNEY](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME\&bg_color=050816\&color=00D4FF\&line=7B61FF\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=MY%20CODING%20JOURNEY)"/>
-
-\</div>
+</div>
 
 ---
 
-\<!-- ================================================= -->
+<!-- ================= DEVELOPER PHILOSOPHY ================= -->
 
-\<!--                  PACMAN GAME                      -->
+<h2 align="center">💡 MY DEVELOPER PHILOSOPHY</h2>
 
-\<!-- ================================================= -->
+<div align="center">
 
-\<h2 align="center">👾 THE DEVELOPER GAME ZONE\</h2>
+### "Technology never stops evolving, and neither should we."
 
-\<div align="center">
+<br/>
 
-### Eat. Code. Repeat.
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=500&lines=Think+Big.;Code+Smart.;Explore+More.;Never+Stop+Learning."/>
 
-\<img width="100%" src="[https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph.svg](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/pacman-contribution-graph.svg)"/>
-
-**Every contribution is another level completed! 🎮**
-
-\</div>
+</div>
 
 ---
 
-\<!-- ================================================= -->
+<!-- ================= CONNECT ================= -->
 
-\<!--                ACHIEVEMENTS                       -->
+<h2 align="center">🌐 CONNECT WITH ME</h2>
 
-\<!-- ================================================= -->
+<div align="center">
 
-\<h2 align="center">🏆 GITHUB TROPHIES\</h2>
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<div align="center">
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-\<img width="100%" src="[https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=8\&column=4)"/>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-\</div>
+<br/><br/>
 
----
+**Open to technology, collaboration, and new opportunities.**
 
-\<!-- ================================================= -->
-
-\<!--                DEV MINDSET                        -->
-
-\<!-- ================================================= -->
-
-\<h2 align="center">🧬 DEVELOPER MINDSET\</h2>
-
-\<div align="center">
-
-```text
-01001101 01000001 01001011 01000101
-```
-
-**Curiosity is my fuel.**
-
-**Code is my language.**
-
-**Technology is my playground.**
-
-**Innovation is my destination.**
-
-\<br/>
-
-\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=1000&color=7B61FF&center=true&vCenter=true&width=500&lines=Stay+Curious.;Keep+Exploring.;Build+Something+Amazing](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=600\&size=17\&duration=2500\&pause=1000\&color=7B61FF\&center=true\&vCenter=true\&width=500\&lines=Stay+Curious.;Keep+Exploring.;Build+Something+Amazing)." />
-
-\</div>
+</div>
 
 ---
 
-\<!-- ================================================= -->
+<!-- ================= BOTTOM FOOTER ================= -->
 
-\<!--                 CONNECT                           -->
+<div align="center">
 
-\<!-- ================================================= -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:090979,100:020024&height=130&section=footer"/>
 
-\<h2 align="center">🌐 LET'S CONNECT\</h2>
+### 🚀 LEARN • BUILD • INNOVATE
 
-\<div align="center">
+**Thanks for visiting my GitHub profile!**
 
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-\<img src="[https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-050816?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<sub>Made with passion by Muhammad Ubaidullah</sub>
 
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<a href="mailto\:YOUR_EMAIL"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
-
-\<br/>\<br/>
-
-**Open to learning, collaboration, and exploring exciting technologies.**
-
-\</div>
-
----
-
-\<!-- ================================================= -->
-
-\<!--                BOTTOM MAIN FOOTER                 -->
-
-\<!-- ================================================= -->
-
-\<div align="center">
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=150&color=0:00D4FF,50:111B3D,100:050816&section=footer&animation=twinkling](https://capsule-render.vercel.app/api?type=venom\&height=150\&color=0:00D4FF,50:111B3D,100:050816\&section=footer\&animation=twinkling)"/>
-
-### `BUILD • LEARN • INNOVATE • REPEAT`
-
-**Thanks for exploring my digital universe! 🚀**
-
-\<sub>Designed with curiosity & powered by code. © Muhammad Ubaidullah\</sub>
-
-\</div>
+</div>
